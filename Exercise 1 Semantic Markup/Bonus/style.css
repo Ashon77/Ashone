@@ -1,0 +1,49 @@
+/* Matching the exact Serif font from the image */
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 40px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+/* Header Grey Box - This is the "Bonus" feature */
+header {
+    background-color: #e0e0e0;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+}
+
+/* Links stay blue and underlined */
+nav a {
+    color: #0000FF;
+    text-decoration: underline;
+    margin-right: 15px;
+}
+
+/* Main content styling */
+h2 { font-size: 28px; }
+h3 { font-size: 22px; }
+
+ul, ol {
+    padding-left: 40px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* The Note and Footer Grey Boxes */
+.note, footer {
+    background-color: #e0e0e0;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+footer {
+    margin-top: 50px;
+}

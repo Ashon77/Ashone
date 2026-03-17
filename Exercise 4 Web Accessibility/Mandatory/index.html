@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wondering Photographer - Exercise 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <!-- Decorative divider: aria-hidden="true" tells screen readers to skip this -->
+        <div class="header-divider" aria-hidden="true">
+            <img src="images/divider.jpg" alt="">
+        </div>
+
+       <!-- Right-aligned shopping cart: aria-label tells screen readers what this button does -->
+        <div class="cart-container">
+            <button class="cart-btn" aria-label="View Shopping Cart">
+                <img src="images/shopping.png" alt="Shopping cart">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Image Card 1 -->
+        <article class="card">
+            <img src="images/greenland-coast.jpg" alt="Aerial view of people sitting on white cliffs overlooking the blue Greenland sea.">
+            <div class="caption-box">
+                <p>This was from a fabulous trip to the coast of Greenland with my family. The water was lovely- but very cold!</p>
+                <button class="add-btn" aria-label="Add Greenland Coast photo to basket">Add to basket</button>
+            </div>
+        </article>
+
+        <!-- Image Card 2 (Corrected to New York for accuracy) -->
+        <article class="card">
+            <img src="images/golden-gate-bridge.jpg" alt="Low angle view of the red towers of the Golden Gate Bridge in New York!">
+            <div class="caption-box">
+                <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+                <button class="add-btn" aria-label="Add Golden Gate Bridge photo to basket">Add to basket</button>
+            </div>
+        </article>
+
+        <!-- Image Card 3 -->
+        <article class="card">
+            <img src="images/greenland-valley.jpg" alt="A lush green river valley stretching between steep mountain ranges.">
+            <div class="caption-box">
+                <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+                <button class="add-btn" aria-label="Add Greenland Valley photo to basket">Add to basket</button>
+            </div>
+        </article>
+
+        <!-- Image Card 4 -->
+        <article class="card">
+            <img src="images/waterfall-cliffs.jpg" alt="A powerful white waterfall crashing down a dark rocky cliffside.">
+            <div class="caption-box">
+                <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+                <button class="add-btn" aria-label="Add Waterfall photo to basket">Add to basket</button>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; Copyright The Wondering Photographer 2018.</p>
+        <nav aria-label="Footer Navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About me</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* ------------------------------
+   Global Bonus Styling
+------------------------------ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ececec, #f7f7f7);
+    color: #333;
+    animation: fadePage 0.8s ease-in-out;
+}
+
+@keyframes fadePage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ------------------------------
+   Bonus Header
+------------------------------ */
+
+.bonus-header {
+    background: linear-gradient(90deg, #222, #444);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    font-size: 18px;
+}
+
+.nav-list a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: #ffcc00;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav-list a:hover::after {
+    width: 100%;
+}
+
+/* ------------------------------
+   Intro Section
+------------------------------ */
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #444;
+}
+
+/* ------------------------------
+   Bonus Gallery
+------------------------------ */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    margin-top: 20px;
+}
+
+.card {
+    background: #fafafa;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img,
+.card video {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card img:hover,
+.card video:hover {
+    transform: scale(1.05);
+}
+
+figcaption {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #555;
+}
+
+/* ------------------------------
+   Bonus Footer
+------------------------------ */
+
+.bonus-footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}

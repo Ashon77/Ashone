@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+    background-color: #d9d9d9 !important;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.story-card {
+    background-color: #ffffff !important;
+    width: 80%;
+    max-width: 700px;
+    padding: 50px 40px 60px;
+    border-radius: 25px !important;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1) !important;
+}
+
+.story-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-title {
+    font-size: 4.5rem !important;
+    color: #2ca022 !important;
+    margin-bottom: 10px;
+    line-height: 1;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 2.5rem !important;
+    color: #2ca022 !important;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+
+}
+
+.story-section {
+    margin-bottom: 30px;
+}
+
+.story-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333 !important;
+    margin-bottom: 15px;
+}
+
+.section-heading {
+    font-size: 2.5rem !important;
+    color: #2ca022 !important;
+    text-align: center;
+    margin: 30px 0 20px;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+
+}
+
+.highlight-box {
+    background-color: #23a620 !important;
+    color: #ffffff !important;
+    padding: 30px;
+    border-radius: 20px !important;
+    margin: 30px 0;
+    text-align: left;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+
+}
+
+.highlight-heading {
+    font-size: 2.3rem !important;
+    color: #ffffff !important;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .story-card {
+        width: 95%;
+        padding: 30px 20px;
+    }
+    .main-title {
+        font-size: 3rem !important;
+    }
+}
